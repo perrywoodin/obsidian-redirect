@@ -64,6 +64,9 @@
 
       document.getElementById('manual-link').href = obsidianUri;
       window.location.href = obsidianUri;
+
+      // Try to close the tab after a short delay
+      setTimeout(function () { window.close(); }, 500);
     })();
   </script>
 </body>
